@@ -1,4 +1,3 @@
-# multicloud-soar-auto-remediation
 # Multi-Cloud SOAR Auto-Remediation Engine (AWS & Azure)
 
 An event-driven **Security Orchestration, Automation, and Response (SOAR)** pipeline built for both **AWS** and **Microsoft Azure**. It detects high-risk public network exposures (`0.0.0.0/0`, `::/0`, `Internet`, or `*`) on sensitive ports (SSH `22`, RDP `3389`, MySQL `3306`, PostgreSQL `5432`) within seconds of creation, automatically revokes the non-compliant rule, and dispatches a structured incident alert to Discord/Slack.
